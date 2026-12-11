@@ -2,64 +2,101 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brian Kelleher</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400&display=swap" rel="stylesheet" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400&display=swap"></noscript>
+    <meta name="description" content="Brian Kelleher — Lead Developer at Institutional Insights &amp; Innovation (i3), building web applications with Laravel and coding models.">
     <style>
-        * {
-            font-family: 'Mukta', serif;
-            font-weight: 300;
-        }
-        .container {
-            max-width: 80ch;
-            padding-right: 40px;
-            padding-left: 40px;
-        }
-
-        p,li {
-            font-size: 18px;
-            line-height: 1.4;
+        :root {
+            --bg: #fafafa;
+            --text: #18181b;
+            --muted: #52525b;
+            --link: #1d4ed8;
+            --link-hover: #1e3a8a;
+            --border: #e4e4e7;
         }
 
-        li {
-            margin-bottom: 5px;
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111113;
+                --text: #f4f4f5;
+                --muted: #a1a1aa;
+                --link: #60a5fa;
+                --link-hover: #93c5fd;
+                --border: #27272a;
+            }
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 1.0625rem;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        main {
+            max-width: 60ch;
+            margin: 0 auto;
+            padding: clamp(3.5rem, 12vh, 7.5rem) 1.5rem 4rem;
+        }
+
+        h1 {
+            margin: 0 0 0.5rem;
+            font-size: clamp(1.75rem, 4vw, 2.125rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            margin: 0 0 2rem;
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        p {
+            margin: 0 0 1.25rem;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
         }
 
         a {
-            color: darkblue;
+            color: var(--link);
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+            transition: color 0.15s ease;
         }
+
         a:hover {
-            color: rgb(95, 95, 95);
+            color: var(--link-hover);
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1 class="title-text">Brian Kelleher</h1>
-        <div id="work">
-            <p>I'm a web application developer writing Laravel, VueJS, and WordPress.</p>
-            <p>Some things I've been working on:</p>
-            <ul>
-                <li><a href="https://sourceryapp.org">An archival document request and fulfillment app</a>, built on Supabase with Nuxt</li>
-                <li><a href="https://fourbieexchange.com/">A promising automobile classifieds and auction platform</a></li>
-                <li><a href="https://wellscan.io/">WellSCAN, A nutritional database, scanning, and reporting platform</a> built on Laravel</li>
-                <li>Financial Reporting applications for the University of Connecticut built on Laravel and OracleDB</li>
-            </ul>
-            <p>Some of my previous work included:</p>
-            <ul>
-                <li>Developing the <a href="https://uconn.edu">flagship site</a>, primary <a href="https://today.uconn.edu/">news application</a>, and <a href="https://impact.uconn.edu">economic impact report</a> for the University of Connecticut</li>
-                <li>A <a href="https://magazine.uconn.edu/2018/09/25/graduating-c-e-o/">livestream video app</a> built on Ruby, VueJS, AWS called Loki</li>
-                <li>An <a href="https://access2ag.com">app designed to match bus routes with locally grown food options</a> built on Firebase and VueJS</li>
-            </ul>
-        </div>
+    <main>
+        <h1>Brian Kelleher</h1>
+        <p class="subtitle">Web Application Developer</p>
 
-        <div id="connect">
-            <p>Connect with me on <a href="https://twitter.com/b_kelleher">Twitter</a></p>
-        </div>
-    </div>
+        <p>
+            I'm a developer building web applications. I currently serve as the lead developer at
+            <a href="https://i3.uconn.edu">Institutional Insights &amp; Innovation (i3)</a>
+            at the University of Connecticut.
+        </p>
+
+        <p>
+            Day to day, I build with Laravel and coding models.
+        </p>
+    </main>
 </body>
 </html>
